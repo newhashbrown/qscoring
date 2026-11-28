@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-21T13:59:20.228Z",
+  "generatedAt": "2026-11-28T14:53:11.626Z",
   "universeSize": 800,
   "entries": [
     {
@@ -243,6 +243,11 @@
       "sector": "Technology"
     },
     {
+      "symbol": "ANF",
+      "name": "Abercrombie & Fitch Co.",
+      "sector": "Consumer Cyclical"
+    },
+    {
       "symbol": "ANT",
       "name": "Anthropic PBC",
       "sector": "Technology"
@@ -313,6 +318,11 @@
       "sector": "Technology"
     },
     {
+      "symbol": "ARXS",
+      "name": "Arxis, Inc. Class A Common Stock",
+      "sector": "Industrials"
+    },
+    {
       "symbol": "ASTS",
       "name": "AST SpaceMobile, Inc.",
       "sector": "Communication Services"
@@ -353,6 +363,11 @@
       "sector": "Consumer Cyclical"
     },
     {
+      "symbol": "AWI",
+      "name": "Armstrong World Industries, Inc.",
+      "sector": "Basic Materials"
+    },
+    {
       "symbol": "AWK",
       "name": "American Water Works Company, Inc.",
       "sector": "Utilities"
@@ -366,6 +381,11 @@
       "symbol": "AXP",
       "name": "American Express Company",
       "sector": "Financial Services"
+    },
+    {
+      "symbol": "AXSM",
+      "name": "Axsome Therapeutics, Inc.",
+      "sector": "Healthcare"
     },
     {
       "symbol": "AXTA",
@@ -693,19 +713,14 @@
       "sector": "Technology"
     },
     {
-      "symbol": "CHD",
-      "name": "Church & Dwight Co., Inc.",
-      "sector": "Consumer Defensive"
-    },
-    {
-      "symbol": "CHE",
-      "name": "Chemed Corporation",
+      "symbol": "CGON",
+      "name": "CG Oncology Inc.",
       "sector": "Healthcare"
     },
     {
-      "symbol": "CHRD",
-      "name": "Chord Energy Corporation",
-      "sector": "Energy"
+      "symbol": "CHD",
+      "name": "Church & Dwight Co., Inc.",
+      "sector": "Consumer Defensive"
     },
     {
       "symbol": "CHRW",
@@ -943,6 +958,11 @@
       "sector": "Industrials"
     },
     {
+      "symbol": "CTA-PA",
+      "name": "EIDP, Inc.",
+      "sector": "Basic Materials"
+    },
+    {
       "symbol": "CTAS",
       "name": "Cintas Corporation",
       "sector": "Industrials"
@@ -981,6 +1001,11 @@
       "symbol": "CW",
       "name": "Curtiss-Wright Corporation",
       "sector": "Industrials"
+    },
+    {
+      "symbol": "CYTK",
+      "name": "Cytokinetics, Incorporated",
+      "sector": "Healthcare"
     },
     {
       "symbol": "D",
@@ -1373,6 +1398,11 @@
       "sector": "Industrials"
     },
     {
+      "symbol": "FCFS",
+      "name": "FirstCash Holdings, Inc",
+      "sector": "Financial Services"
+    },
+    {
       "symbol": "FCNCA",
       "name": "First Citizens BancShares, Inc.",
       "sector": "Financial Services"
@@ -1713,6 +1743,11 @@
       "sector": "Industrials"
     },
     {
+      "symbol": "HL",
+      "name": "Hecla Mining Company",
+      "sector": "Basic Materials"
+    },
+    {
       "symbol": "HLI",
       "name": "Houlihan Lokey, Inc.",
       "sector": "Financial Services"
@@ -1835,6 +1870,11 @@
     {
       "symbol": "ILMN",
       "name": "Illumina, Inc.",
+      "sector": "Healthcare"
+    },
+    {
+      "symbol": "IMVT",
+      "name": "Immunovant, Inc.",
       "sector": "Healthcare"
     },
     {
@@ -2161,11 +2201,6 @@
       "symbol": "LVS",
       "name": "Las Vegas Sands Corp.",
       "sector": "Consumer Cyclical"
-    },
-    {
-      "symbol": "LW",
-      "name": "Lamb Weston Holdings, Inc.",
-      "sector": "Consumer Defensive"
     },
     {
       "symbol": "LYV",
@@ -2688,11 +2723,6 @@
       "sector": "Financial Services"
     },
     {
-      "symbol": "PBF",
-      "name": "PBF Energy Inc.",
-      "sector": "Energy"
-    },
-    {
       "symbol": "PCAR",
       "name": "PACCAR Inc",
       "sector": "Industrials"
@@ -3013,6 +3043,11 @@
       "sector": "Consumer Cyclical"
     },
     {
+      "symbol": "RMBS",
+      "name": "Rambus Inc.",
+      "sector": "Technology"
+    },
+    {
       "symbol": "RMD",
       "name": "ResMed Inc.",
       "sector": "Healthcare"
@@ -3148,11 +3183,6 @@
       "sector": "Financial Services"
     },
     {
-      "symbol": "SFD",
-      "name": "Smithfield Foods, Inc.",
-      "sector": "Consumer Defensive"
-    },
-    {
       "symbol": "SGI",
       "name": "Somnigroup International Inc",
       "sector": "Consumer Cyclical"
@@ -3176,11 +3206,6 @@
       "symbol": "SJM",
       "name": "The J. M. Smucker Company",
       "sector": "Consumer Defensive"
-    },
-    {
-      "symbol": "SLAB",
-      "name": "Silicon Laboratories Inc.",
-      "sector": "Technology"
     },
     {
       "symbol": "SLB",
@@ -3368,11 +3393,6 @@
       "sector": "Communication Services"
     },
     {
-      "symbol": "TAP",
-      "name": "Molson Coors Beverage Company",
-      "sector": "Consumer Defensive"
-    },
-    {
       "symbol": "TCPA",
       "name": "TransCanada PipeLines Limited 6",
       "sector": "Energy"
@@ -3518,11 +3538,6 @@
       "sector": "Consumer Defensive"
     },
     {
-      "symbol": "TTAN",
-      "name": "ServiceTitan, Inc.",
-      "sector": "Technology"
-    },
-    {
       "symbol": "TTC",
       "name": "The Toro Company",
       "sector": "Industrials"
@@ -3588,11 +3603,6 @@
       "sector": "Real Estate"
     },
     {
-      "symbol": "UGI",
-      "name": "UGI Corporation",
-      "sector": "Utilities"
-    },
-    {
       "symbol": "UHAL",
       "name": "U-Haul Holding Company",
       "sector": "Industrials"
@@ -3641,11 +3651,6 @@
       "symbol": "UPS",
       "name": "United Parcel Service, Inc.",
       "sector": "Industrials"
-    },
-    {
-      "symbol": "URBN",
-      "name": "Urban Outfitters, Inc.",
-      "sector": "Consumer Cyclical"
     },
     {
       "symbol": "URI",
@@ -3761,11 +3766,6 @@
       "symbol": "VST",
       "name": "Vistra Corp.",
       "sector": "Utilities"
-    },
-    {
-      "symbol": "VSXY",
-      "name": "Victoria's Secret & Company",
-      "sector": "Consumer Cyclical"
     },
     {
       "symbol": "VTR",
