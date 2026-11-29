@@ -1,6 +1,6 @@
 {
   "promptVersion": "v1",
-  "count": 933,
+  "count": 937,
   "levels": {
     "A": {
       "tariffs": "medium",
@@ -6830,8 +6830,8 @@
       "tariffs": "medium",
       "drug_pricing": "none",
       "tax_policy": "low",
-      "energy_regulation": "low",
-      "antitrust": "medium",
+      "energy_regulation": "medium",
+      "antitrust": "low",
       "china_supply_chain": "medium"
     },
     "CTA-PB": {
@@ -7465,6 +7465,38 @@
       "energy_regulation": "low",
       "antitrust": "low",
       "china_supply_chain": "medium"
+    },
+    "ANF": {
+      "tariffs": "high",
+      "drug_pricing": "none",
+      "tax_policy": "low",
+      "energy_regulation": "low",
+      "antitrust": "low",
+      "china_supply_chain": "high"
+    },
+    "ARXS": {
+      "tariffs": "medium",
+      "drug_pricing": "none",
+      "tax_policy": "low",
+      "energy_regulation": "low",
+      "antitrust": "low",
+      "china_supply_chain": "medium"
+    },
+    "AWI": {
+      "tariffs": "medium",
+      "drug_pricing": "none",
+      "tax_policy": "medium",
+      "energy_regulation": "medium",
+      "antitrust": "low",
+      "china_supply_chain": "medium"
+    },
+    "CGON": {
+      "tariffs": "low",
+      "drug_pricing": "high",
+      "tax_policy": "low",
+      "energy_regulation": "none",
+      "antitrust": "none",
+      "china_supply_chain": "low"
     }
   }
 }
