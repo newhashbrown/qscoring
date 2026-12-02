@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:53:11.626Z",
+  "generatedAt": "2026-12-02T00:52:15.045Z",
   "universeSize": 800,
   "entries": [
     {
@@ -223,11 +223,6 @@
       "sector": "Financial Services"
     },
     {
-      "symbol": "AMRX",
-      "name": "Amneal Pharmaceuticals, Inc.",
-      "sector": "Healthcare"
-    },
-    {
       "symbol": "AMT",
       "name": "American Tower Corporation",
       "sector": "Real Estate"
@@ -285,11 +280,6 @@
     {
       "symbol": "APP",
       "name": "AppLovin Corporation",
-      "sector": "Technology"
-    },
-    {
-      "symbol": "APPF",
-      "name": "AppFolio Inc.",
       "sector": "Technology"
     },
     {
@@ -363,11 +353,6 @@
       "sector": "Consumer Cyclical"
     },
     {
-      "symbol": "AWI",
-      "name": "Armstrong World Industries, Inc.",
-      "sector": "Basic Materials"
-    },
-    {
       "symbol": "AWK",
       "name": "American Water Works Company, Inc.",
       "sector": "Utilities"
@@ -381,11 +366,6 @@
       "symbol": "AXP",
       "name": "American Express Company",
       "sector": "Financial Services"
-    },
-    {
-      "symbol": "AXSM",
-      "name": "Axsome Therapeutics, Inc.",
-      "sector": "Healthcare"
     },
     {
       "symbol": "AXTA",
@@ -523,11 +503,6 @@
       "sector": "Financial Services"
     },
     {
-      "symbol": "BOKF",
-      "name": "BOK Financial Corporation",
-      "sector": "Financial Services"
-    },
-    {
       "symbol": "BR",
       "name": "Broadridge Financial Solutions, Inc.",
       "sector": "Technology"
@@ -646,11 +621,6 @@
       "symbol": "CBRS",
       "name": "Cerebras Systems Inc.",
       "sector": "Technology"
-    },
-    {
-      "symbol": "CBSH",
-      "name": "Commerce Bancshares, Inc.",
-      "sector": "Financial Services"
     },
     {
       "symbol": "CCI",
@@ -1398,11 +1368,6 @@
       "sector": "Industrials"
     },
     {
-      "symbol": "FCFS",
-      "name": "FirstCash Holdings, Inc",
-      "sector": "Financial Services"
-    },
-    {
       "symbol": "FCNCA",
       "name": "First Citizens BancShares, Inc.",
       "sector": "Financial Services"
@@ -1828,6 +1793,11 @@
       "sector": "Healthcare"
     },
     {
+      "symbol": "HUT",
+      "name": "Hut 8 Corp.",
+      "sector": "Financial Services"
+    },
+    {
       "symbol": "HWM",
       "name": "Howmet Aerospace Inc.",
       "sector": "Industrials"
@@ -1856,6 +1826,11 @@
       "symbol": "IDXX",
       "name": "IDEXX Laboratories, Inc.",
       "sector": "Healthcare"
+    },
+    {
+      "symbol": "IESC",
+      "name": "IES Holdings, Inc.",
+      "sector": "Industrials"
     },
     {
       "symbol": "IEX",
@@ -2066,6 +2041,11 @@
       "symbol": "KO",
       "name": "The Coca-Cola Company",
       "sector": "Consumer Defensive"
+    },
+    {
+      "symbol": "KOD",
+      "name": "Kodiak Sciences Inc.",
+      "sector": "Healthcare"
     },
     {
       "symbol": "KR",
@@ -2341,6 +2321,11 @@
       "symbol": "MO",
       "name": "Altria Group, Inc.",
       "sector": "Consumer Defensive"
+    },
+    {
+      "symbol": "MOD",
+      "name": "Modexus Solutions, Inc.",
+      "sector": "Industrials"
     },
     {
       "symbol": "MOG-A",
@@ -2843,11 +2828,6 @@
       "sector": "Healthcare"
     },
     {
-      "symbol": "POOL",
-      "name": "Pool Corporation",
-      "sector": "Industrials"
-    },
-    {
       "symbol": "PPG",
       "name": "PPG Industries, Inc.",
       "sector": "Basic Materials"
@@ -2946,6 +2926,11 @@
       "symbol": "R",
       "name": "Ryder System, Inc.",
       "sector": "Industrials"
+    },
+    {
+      "symbol": "RAL",
+      "name": "Ralliant Corp",
+      "sector": "Technology"
     },
     {
       "symbol": "RBA",
@@ -3548,6 +3533,11 @@
       "sector": "Industrials"
     },
     {
+      "symbol": "TTMI",
+      "name": "TTM Technologies, Inc.",
+      "sector": "Technology"
+    },
+    {
       "symbol": "TTWO",
       "name": "Take-Two Interactive Software, Inc.",
       "sector": "Technology"
@@ -3561,6 +3551,11 @@
       "symbol": "TWLO",
       "name": "Twilio Inc.",
       "sector": "Technology"
+    },
+    {
+      "symbol": "TWST",
+      "name": "Twist Bioscience Corporation",
+      "sector": "Healthcare"
     },
     {
       "symbol": "TXN",
@@ -3678,6 +3673,11 @@
       "sector": "Financial Services"
     },
     {
+      "symbol": "VCTR",
+      "name": "Victory Capital Holdings, Inc.",
+      "sector": "Financial Services"
+    },
+    {
       "symbol": "VEEV",
       "name": "Veeva Systems Inc.",
       "sector": "Technology"
@@ -3693,6 +3693,11 @@
       "sector": "Energy"
     },
     {
+      "symbol": "VIAV",
+      "name": "Viavi Solutions Inc.",
+      "sector": "Technology"
+    },
+    {
       "symbol": "VICI",
       "name": "VICI Properties Inc.",
       "sector": "Real Estate"
@@ -3706,11 +3711,6 @@
       "symbol": "VLTO",
       "name": "Veralto Corporation",
       "sector": "Industrials"
-    },
-    {
-      "symbol": "VLY",
-      "name": "Valley National Bancorp",
-      "sector": "Financial Services"
     },
     {
       "symbol": "VMC",
@@ -3768,6 +3768,11 @@
       "sector": "Utilities"
     },
     {
+      "symbol": "VSXY",
+      "name": "Victoria's Secret & Company",
+      "sector": "Consumer Cyclical"
+    },
+    {
       "symbol": "VTR",
       "name": "Ventas, Inc.",
       "sector": "Real Estate"
@@ -3796,11 +3801,6 @@
       "symbol": "WAB",
       "name": "Westinghouse Air Brake Technologies Corporation",
       "sector": "Industrials"
-    },
-    {
-      "symbol": "WAL",
-      "name": "Western Alliance Bancorporation",
-      "sector": "Financial Services"
     },
     {
       "symbol": "WAT",
