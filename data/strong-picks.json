@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-02T00:52:15.045Z",
+  "generatedAt": "2026-12-03T06:00:25.958Z",
   "universeSize": 800,
   "picks": [
     {
       "ticker": "EIX",
       "companyName": "Edison International",
       "sector": "Utilities",
-      "price": 62.52,
-      "changePercent": -0.43000477783085844,
-      "composite": 64,
-      "signal": "BUY_LONG_TERM",
+      "price": 63.59,
+      "changePercent": 1.7114523352527193,
+      "composite": 65,
+      "signal": "BUY_SHORT_TERM",
       "confidence": "MEDIUM",
       "longTermScore": 66,
-      "shortTermScore": 62,
+      "shortTermScore": 65,
       "categories": [
         {
           "name": "value",
           "label": "Value",
-          "score": 79
+          "score": 78
         },
         {
           "name": "growth",
@@ -27,7 +27,7 @@
         {
           "name": "momentum",
           "label": "Momentum",
-          "score": 62
+          "score": 68
         },
         {
           "name": "profitability",
@@ -37,18 +37,18 @@
         {
           "name": "risk",
           "label": "Risk",
-          "score": 52
+          "score": 53
         }
       ],
       "header": {
-        "marketCap": 24056897057,
+        "marketCap": 24410901300,
         "sharesOutstanding": 384787221,
         "floatShares": 383663642,
         "freeFloatPercent": 99.708,
-        "avgDollarVolume20": 192813199.20200002,
+        "avgDollarVolume20": 185412487.90800002,
         "week52High": 81.62,
         "week52Low": 51.1,
-        "dividendYield": 0.05614203,
+        "dividendYield": 0.05532787,
         "sizeBucket": "large"
       }
     },
@@ -56,9 +56,9 @@
       "ticker": "R",
       "companyName": "Ryder System, Inc.",
       "sector": "Industrials",
-      "price": 295.875,
-      "changePercent": 3.1067047672149504,
-      "composite": 63,
+      "price": 297.84,
+      "changePercent": 0.5740528128587792,
+      "composite": 64,
       "signal": "BUY_SHORT_TERM",
       "confidence": "MEDIUM",
       "longTermScore": 59,
@@ -77,7 +77,7 @@
         {
           "name": "momentum",
           "label": "Momentum",
-          "score": 78
+          "score": 79
         },
         {
           "name": "profitability",
@@ -91,14 +91,14 @@
         }
       ],
       "header": {
-        "marketCap": 11304331523,
+        "marketCap": 11408286428,
         "sharesOutstanding": 38218715,
         "floatShares": 36823794,
         "freeFloatPercent": 96.35016,
-        "avgDollarVolume20": 80921238.98024999,
-        "week52High": 296.45,
+        "avgDollarVolume20": 80036418.59599999,
+        "week52High": 300.68,
         "week52Low": 169.77,
-        "dividendYield": 0.01298262,
+        "dividendYield": 0.01286432,
         "sizeBucket": "large"
       }
     },
@@ -106,13 +106,13 @@
       "ticker": "AMG",
       "companyName": "Affiliated Managers Group, Inc.",
       "sector": "Financial Services",
-      "price": 384.09,
-      "changePercent": 1.959066656048418,
-      "composite": 62,
+      "price": 388.47,
+      "changePercent": 1.1403577286573596,
+      "composite": 63,
       "signal": "BUY_SHORT_TERM",
       "confidence": "MEDIUM",
       "longTermScore": 61,
-      "shortTermScore": 64,
+      "shortTermScore": 65,
       "categories": [
         {
           "name": "value",
@@ -127,7 +127,7 @@
         {
           "name": "momentum",
           "label": "Momentum",
-          "score": 66
+          "score": 70
         },
         {
           "name": "profitability",
@@ -145,7 +145,7 @@
         "sharesOutstanding": 24688900,
         "floatShares": 23688979,
         "freeFloatPercent": 95.94992,
-        "avgDollarVolume20": 123957419.8375,
+        "avgDollarVolume20": 119804866.69100001,
         "week52High": 408.07,
         "week52Low": 254.44,
         "dividendYield": 0.000104142258,
@@ -153,15 +153,65 @@
       }
     },
     {
+      "ticker": "MU",
+      "companyName": "Micron Technology, Inc.",
+      "sector": "Technology",
+      "price": 733.09,
+      "changePercent": 0.20640258071570997,
+      "composite": 63,
+      "signal": "BUY_LONG_TERM",
+      "confidence": "MEDIUM",
+      "longTermScore": 66,
+      "shortTermScore": 60,
+      "categories": [
+        {
+          "name": "value",
+          "label": "Value",
+          "score": 56
+        },
+        {
+          "name": "growth",
+          "label": "Growth",
+          "score": 100
+        },
+        {
+          "name": "momentum",
+          "label": "Momentum",
+          "score": 62
+        },
+        {
+          "name": "profitability",
+          "label": "Profitability",
+          "score": 83
+        },
+        {
+          "name": "risk",
+          "label": "Risk",
+          "score": 25
+        }
+      ],
+      "header": {
+        "marketCap": 833075833771,
+        "sharesOutstanding": 1134934313,
+        "floatShares": 1127689515,
+        "freeFloatPercent": 99.36165,
+        "avgDollarVolume20": 26521700327.394,
+        "week52High": 1255,
+        "week52Low": 221.69,
+        "dividendYield": 0.000769723308,
+        "sizeBucket": "mega"
+      }
+    },
+    {
       "ticker": "CPAY",
       "companyName": "Corpay, Inc.",
       "sector": "Technology",
-      "price": 449.11,
-      "changePercent": -0.8806003089825666,
+      "price": 462.97,
+      "changePercent": 3.1021735257438103,
       "composite": 62,
       "signal": "BUY_SHORT_TERM",
       "confidence": "MEDIUM",
-      "longTermScore": 60,
+      "longTermScore": 59,
       "shortTermScore": 64,
       "categories": [
         {
@@ -191,11 +241,11 @@
         }
       ],
       "header": {
-        "marketCap": 28697761592,
+        "marketCap": 29404010562,
         "sharesOutstanding": 63971827,
         "floatShares": 61524239,
         "freeFloatPercent": 96.17396,
-        "avgDollarVolume20": 235519431.33700004,
+        "avgDollarVolume20": 252530348.62399998,
         "week52High": 479.53,
         "week52Low": 281.16,
         "dividendYield": 0,
@@ -203,62 +253,62 @@
       }
     },
     {
-      "ticker": "MU",
-      "companyName": "Micron Technology, Inc.",
-      "sector": "Technology",
-      "price": 725.62,
-      "changePercent": 5.092257335689246,
-      "composite": 62,
-      "signal": "BUY_LONG_TERM",
+      "ticker": "SARO",
+      "companyName": "StandardAero, Inc.",
+      "sector": "Industrials",
+      "price": 29.04,
+      "changePercent": 3.381986472054109,
+      "composite": 61,
+      "signal": "BUY_SHORT_TERM",
       "confidence": "MEDIUM",
-      "longTermScore": 66,
-      "shortTermScore": 59,
+      "longTermScore": 59,
+      "shortTermScore": 62,
       "categories": [
         {
           "name": "value",
           "label": "Value",
-          "score": 56
+          "score": 58
         },
         {
           "name": "growth",
           "label": "Growth",
-          "score": 100
+          "score": 86
         },
         {
           "name": "momentum",
           "label": "Momentum",
-          "score": 60
+          "score": 61
         },
         {
           "name": "profitability",
           "label": "Profitability",
-          "score": 83
+          "score": 38
         },
         {
           "name": "risk",
           "label": "Risk",
-          "score": 25
+          "score": 61
         }
       ],
       "header": {
-        "marketCap": 827662191264,
-        "sharesOutstanding": 1134934305,
-        "floatShares": 1127689515,
-        "freeFloatPercent": 99.36166,
-        "avgDollarVolume20": 26247302023.066998,
-        "week52High": 1255,
-        "week52Low": 221.69,
-        "dividendYield": 0.000774757974,
-        "sizeBucket": "mega"
+        "marketCap": 9492453534,
+        "sharesOutstanding": 328231450,
+        "floatShares": 213927300,
+        "freeFloatPercent": 65.17575,
+        "avgDollarVolume20": 107170052.82500002,
+        "week52High": 34.48,
+        "week52Low": 19.56,
+        "dividendYield": 0,
+        "sizeBucket": "mid"
       }
     },
     {
       "ticker": "SSB",
       "companyName": "SouthState Bank Corp.",
       "sector": "Financial Services",
-      "price": 99.97,
-      "changePercent": -0.9118842303498877,
-      "composite": 62,
+      "price": 99.94,
+      "changePercent": -0.03000900270081138,
+      "composite": 61,
       "signal": "BUY_LONG_TERM",
       "confidence": "MEDIUM",
       "longTermScore": 62,
@@ -277,7 +327,7 @@
         {
           "name": "momentum",
           "label": "Momentum",
-          "score": 54
+          "score": 52
         },
         {
           "name": "profitability",
@@ -291,173 +341,23 @@
         }
       ],
       "header": {
-        "marketCap": 9665173978,
+        "marketCap": 9669041207,
         "sharesOutstanding": 96680744,
         "floatShares": 95465230,
         "freeFloatPercent": 98.74275,
-        "avgDollarVolume20": 68622206.784,
+        "avgDollarVolume20": 64974003.057,
         "week52High": 112.2,
         "week52Low": 87.48,
-        "dividendYield": 0.02520756,
+        "dividendYield": 0.02519748,
         "sizeBucket": "mid"
       }
     },
     {
-      "ticker": "HST",
-      "companyName": "Host Hotels & Resorts, Inc.",
-      "sector": "Real Estate",
-      "price": 25.48,
-      "changePercent": 2.2061772964300066,
-      "composite": 61,
-      "signal": "BUY_SHORT_TERM",
-      "confidence": "MEDIUM",
-      "longTermScore": 57,
-      "shortTermScore": 65,
-      "categories": [
-        {
-          "name": "value",
-          "label": "Value",
-          "score": 63
-        },
-        {
-          "name": "growth",
-          "label": "Growth",
-          "score": 46
-        },
-        {
-          "name": "momentum",
-          "label": "Momentum",
-          "score": 77
-        },
-        {
-          "name": "profitability",
-          "label": "Profitability",
-          "score": 49
-        },
-        {
-          "name": "risk",
-          "label": "Risk",
-          "score": 63
-        }
-      ],
-      "header": {
-        "marketCap": 17457774880,
-        "sharesOutstanding": 685156000,
-        "floatShares": 674129784,
-        "freeFloatPercent": 98.3907,
-        "avgDollarVolume20": 211244844.68150002,
-        "week52High": 26.19,
-        "week52Low": 17.04,
-        "dividendYield": 0.0655416,
-        "sizeBucket": "large"
-      }
-    },
-    {
-      "ticker": "KEY",
-      "companyName": "KeyCorp",
+      "ticker": "VCTR",
+      "companyName": "Victory Capital Holdings, Inc.",
       "sector": "Financial Services",
-      "price": 19.93,
-      "changePercent": -2.015732546705999,
-      "composite": 61,
-      "signal": "BUY_LONG_TERM",
-      "confidence": "MEDIUM",
-      "longTermScore": 63,
-      "shortTermScore": 59,
-      "categories": [
-        {
-          "name": "value",
-          "label": "Value",
-          "score": 60
-        },
-        {
-          "name": "growth",
-          "label": "Growth",
-          "score": 81
-        },
-        {
-          "name": "momentum",
-          "label": "Momentum",
-          "score": 44
-        },
-        {
-          "name": "profitability",
-          "label": "Profitability",
-          "score": 46
-        },
-        {
-          "name": "risk",
-          "label": "Risk",
-          "score": 73
-        }
-      ],
-      "header": {
-        "marketCap": 21511817075,
-        "sharesOutstanding": 1079368644,
-        "floatShares": 1052237607,
-        "freeFloatPercent": 97.4864,
-        "avgDollarVolume20": 280684894.804,
-        "week52High": 24.07,
-        "week52Low": 18.26,
-        "dividendYield": 0.041144,
-        "sizeBucket": "large"
-      }
-    },
-    {
-      "ticker": "SARO",
-      "companyName": "StandardAero, Inc.",
-      "sector": "Industrials",
-      "price": 28.09,
-      "changePercent": 0.5728607232366636,
-      "composite": 61,
-      "signal": "BUY_SHORT_TERM",
-      "confidence": "MEDIUM",
-      "longTermScore": 60,
-      "shortTermScore": 62,
-      "categories": [
-        {
-          "name": "value",
-          "label": "Value",
-          "score": 59
-        },
-        {
-          "name": "growth",
-          "label": "Growth",
-          "score": 86
-        },
-        {
-          "name": "momentum",
-          "label": "Momentum",
-          "score": 59
-        },
-        {
-          "name": "profitability",
-          "label": "Profitability",
-          "score": 38
-        },
-        {
-          "name": "risk",
-          "label": "Risk",
-          "score": 61
-        }
-      ],
-      "header": {
-        "marketCap": 9220021431,
-        "sharesOutstanding": 328231450,
-        "floatShares": 213927300,
-        "freeFloatPercent": 65.17575,
-        "avgDollarVolume20": 111370810.11850002,
-        "week52High": 34.48,
-        "week52Low": 19.56,
-        "dividendYield": 0,
-        "sizeBucket": "mid"
-      }
-    },
-    {
-      "ticker": "SIRI",
-      "companyName": "Sirius XM Holdings Inc.",
-      "sector": "Communication Services",
-      "price": 32.9836,
-      "changePercent": 1.4880000000000082,
+      "price": 127.03,
+      "changePercent": 1.0580747812251379,
       "composite": 61,
       "signal": "BUY_SHORT_TERM",
       "confidence": "MEDIUM",
@@ -467,122 +367,222 @@
         {
           "name": "value",
           "label": "Value",
-          "score": 54
+          "score": 46
         },
         {
           "name": "growth",
           "label": "Growth",
-          "score": 45
+          "score": 61
         },
         {
           "name": "momentum",
           "label": "Momentum",
-          "score": 72
-        },
-        {
-          "name": "profitability",
-          "label": "Profitability",
-          "score": 52
-        },
-        {
-          "name": "risk",
-          "label": "Risk",
-          "score": 73
-        }
-      ],
-      "header": {
-        "marketCap": 11083881780,
-        "sharesOutstanding": 336487000,
-        "floatShares": 310767280,
-        "freeFloatPercent": 92.3564,
-        "avgDollarVolume20": 135768010.20046,
-        "week52High": 33.76,
-        "week52Low": 19.77,
-        "dividendYield": 0.03271736,
-        "sizeBucket": "large"
-      }
-    },
-    {
-      "ticker": "SPG",
-      "companyName": "Simon Property Group, Inc.",
-      "sector": "Real Estate",
-      "price": 232.45,
-      "changePercent": -0.33870691133597175,
-      "composite": 61,
-      "signal": "BUY_SHORT_TERM",
-      "confidence": "MEDIUM",
-      "longTermScore": 58,
-      "shortTermScore": 63,
-      "categories": [
-        {
-          "name": "value",
-          "label": "Value",
-          "score": 41
-        },
-        {
-          "name": "growth",
-          "label": "Growth",
-          "score": 52
-        },
-        {
-          "name": "momentum",
-          "label": "Momentum",
-          "score": 71
-        },
-        {
-          "name": "profitability",
-          "label": "Profitability",
           "score": 79
         },
         {
+          "name": "profitability",
+          "label": "Profitability",
+          "score": 63
+        },
+        {
           "name": "risk",
           "label": "Risk",
-          "score": 59
+          "score": 55
         }
       ],
       "header": {
-        "marketCap": 75209429950,
-        "sharesOutstanding": 323551000,
-        "floatShares": 320388613,
-        "freeFloatPercent": 99.0226,
-        "avgDollarVolume20": 331016119.879,
-        "week52High": 238.5,
-        "week52Low": 177.88,
-        "dividendYield": 0.0382878,
-        "sizeBucket": "large"
+        "marketCap": 7851812048,
+        "sharesOutstanding": 61803928,
+        "floatShares": 46346148,
+        "freeFloatPercent": 74.989,
+        "avgDollarVolume20": 78568448.938,
+        "week52High": 129.31,
+        "week52Low": 60.74,
+        "dividendYield": 0.01558516,
+        "sizeBucket": "mid"
       }
     },
     {
-      "ticker": "UMBF",
-      "companyName": "UMB Financial Corporation",
-      "sector": "Financial Services",
-      "price": 127.45,
-      "changePercent": -0.8788303002022161,
-      "composite": 61,
-      "signal": "BUY_LONG_TERM",
+      "ticker": "AES",
+      "companyName": "The AES Corporation",
+      "sector": "Utilities",
+      "price": 15.04,
+      "changePercent": 0.0665336,
+      "composite": 60,
+      "signal": "HOLD",
       "confidence": "MEDIUM",
-      "longTermScore": 62,
+      "longTermScore": 60,
       "shortTermScore": 60,
       "categories": [
         {
           "name": "value",
           "label": "Value",
-          "score": 60
+          "score": 74
         },
         {
           "name": "growth",
           "label": "Growth",
-          "score": 74
+          "score": 31
         },
         {
           "name": "momentum",
           "label": "Momentum",
-          "score": 53
+          "score": 57
         },
         {
           "name": "profitability",
           "label": "Profitability",
-          "score": 50
+          "score": 51
+        },
+        {
+          "name": "risk",
+          "label": "Risk",
+          "score": 80
+        }
+      ],
+      "header": {
+        "marketCap": 10732012456,
+        "sharesOutstanding": 713564658,
+        "floatShares": 708955030,
+        "freeFloatPercent": 99.354,
+        "avgDollarVolume20": 270912812.2185,
+        "week52High": 17.65,
+        "week52Low": 13.36,
+        "dividendYield": 0.05102992,
+        "sizeBucket": "large"
+      }
+    },
+    {
+      "ticker": "BIPI",
+      "companyName": "BIP Bermuda Holdings I Limited",
+      "sector": "Industrials",
+      "price": 15.08,
+      "changePercent": 2.0988490182803012,
+      "composite": 60,
+      "signal": "BUY_LONG_TERM",
+      "confidence": "MEDIUM",
+      "longTermScore": 66,
+      "shortTermScore": 54,
+      "categories": [
+        {
+          "name": "value",
+          "label": "Value",
+          "score": 77
+        },
+        {
+          "name": "growth",
+          "label": "Growth",
+          "score": 57
+        },
+        {
+          "name": "momentum",
+          "label": "Momentum",
+          "score": 37
+        },
+        {
+          "name": "profitability",
+          "label": "Profitability",
+          "score": 68
+        },
+        {
+          "name": "risk",
+          "label": "Risk",
+          "score": 65
+        }
+      ],
+      "header": {
+        "marketCap": 11741579789,
+        "sharesOutstanding": 794961394,
+        "floatShares": 0,
+        "freeFloatPercent": 0,
+        "avgDollarVolume20": 723061.1815,
+        "week52High": 17.55,
+        "week52Low": 14.44,
+        "dividendYield": 0.0867434,
+        "sizeBucket": "large"
+      }
+    },
+    {
+      "ticker": "EXPD",
+      "companyName": "Expeditors International of Washington, Inc.",
+      "sector": "Industrials",
+      "price": 207.4,
+      "changePercent": 1.9415089702629724,
+      "composite": 60,
+      "signal": "BUY_SHORT_TERM",
+      "confidence": "MEDIUM",
+      "longTermScore": 56,
+      "shortTermScore": 65,
+      "categories": [
+        {
+          "name": "value",
+          "label": "Value",
+          "score": 49
+        },
+        {
+          "name": "growth",
+          "label": "Growth",
+          "score": 47
+        },
+        {
+          "name": "momentum",
+          "label": "Momentum",
+          "score": 70
+        },
+        {
+          "name": "profitability",
+          "label": "Profitability",
+          "score": 54
+        },
+        {
+          "name": "risk",
+          "label": "Risk",
+          "score": 77
+        }
+      ],
+      "header": {
+        "marketCap": 26515526070,
+        "sharesOutstanding": 129111000,
+        "floatShares": 128298246,
+        "freeFloatPercent": 99.3705,
+        "avgDollarVolume20": 307194675.4165,
+        "week52High": 207.93,
+        "week52Low": 129.59,
+        "dividendYield": 0.0078882,
+        "sizeBucket": "large"
+      }
+    },
+    {
+      "ticker": "FIVE",
+      "companyName": "Five Below, Inc.",
+      "sector": "Consumer Cyclical",
+      "price": 207.26,
+      "changePercent": -2.8043519039579903,
+      "composite": 60,
+      "signal": "BUY_LONG_TERM",
+      "confidence": "MEDIUM",
+      "longTermScore": 60,
+      "shortTermScore": 59,
+      "categories": [
+        {
+          "name": "value",
+          "label": "Value",
+          "score": 51
+        },
+        {
+          "name": "growth",
+          "label": "Growth",
+          "score": 78
+        },
+        {
+          "name": "momentum",
+          "label": "Momentum",
+          "score": 49
+        },
+        {
+          "name": "profitability",
+          "label": "Profitability",
+          "score": 53
         },
         {
           "name": "risk",
@@ -591,15 +591,15 @@
         }
       ],
       "header": {
-        "marketCap": 9680165497,
-        "sharesOutstanding": 75952652,
-        "floatShares": 72930010,
-        "freeFloatPercent": 96.02036,
-        "avgDollarVolume20": 73167868.28450002,
-        "week52High": 153.32,
-        "week52Low": 107.12,
-        "dividendYield": 0.01404472,
-        "sizeBucket": "mid"
+        "marketCap": 11460514448,
+        "sharesOutstanding": 55295351,
+        "floatShares": 53786141,
+        "freeFloatPercent": 97.27064,
+        "avgDollarVolume20": 203956788.2595,
+        "week52High": 263.88,
+        "week52Low": 159,
+        "dividendYield": 0,
+        "sizeBucket": "large"
       }
     }
   ]

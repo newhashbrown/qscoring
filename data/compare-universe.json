@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:52:15.045Z",
+  "generatedAt": "2026-12-03T06:00:25.958Z",
   "universeSize": 800,
   "entries": [
     {
@@ -223,6 +223,11 @@
       "sector": "Financial Services"
     },
     {
+      "symbol": "AMRX",
+      "name": "Amneal Pharmaceuticals, Inc.",
+      "sector": "Healthcare"
+    },
+    {
       "symbol": "AMT",
       "name": "American Tower Corporation",
       "sector": "Real Estate"
@@ -366,6 +371,11 @@
       "symbol": "AXP",
       "name": "American Express Company",
       "sector": "Financial Services"
+    },
+    {
+      "symbol": "AXSM",
+      "name": "Axsome Therapeutics, Inc.",
+      "sector": "Healthcare"
     },
     {
       "symbol": "AXTA",
@@ -658,11 +668,6 @@
       "sector": "Utilities"
     },
     {
-      "symbol": "CELH",
-      "name": "Celsius Holdings, Inc.",
-      "sector": "Consumer Defensive"
-    },
-    {
       "symbol": "CF",
       "name": "CF Industries Holdings, Inc.",
       "sector": "Basic Materials"
@@ -835,6 +840,11 @@
     {
       "symbol": "COR",
       "name": "Cencora, Inc.",
+      "sector": "Healthcare"
+    },
+    {
+      "symbol": "CORT",
+      "name": "Corcept Therapeutics Incorporated",
       "sector": "Healthcare"
     },
     {
@@ -2323,11 +2333,6 @@
       "sector": "Consumer Defensive"
     },
     {
-      "symbol": "MOD",
-      "name": "Modexus Solutions, Inc.",
-      "sector": "Industrials"
-    },
-    {
       "symbol": "MOG-A",
       "name": "Moog Inc.",
       "sector": "Industrials"
@@ -2828,6 +2833,11 @@
       "sector": "Healthcare"
     },
     {
+      "symbol": "POOL",
+      "name": "Pool Corporation",
+      "sector": "Industrials"
+    },
+    {
       "symbol": "PPG",
       "name": "PPG Industries, Inc.",
       "sector": "Basic Materials"
@@ -3001,6 +3011,11 @@
       "symbol": "RHP",
       "name": "Ryman Hospitality Properties, Inc.",
       "sector": "Real Estate"
+    },
+    {
+      "symbol": "RIOT",
+      "name": "Riot Platforms, Inc.",
+      "sector": "Financial Services"
     },
     {
       "symbol": "RIVN",
@@ -3533,11 +3548,6 @@
       "sector": "Industrials"
     },
     {
-      "symbol": "TTMI",
-      "name": "TTM Technologies, Inc.",
-      "sector": "Technology"
-    },
-    {
       "symbol": "TTWO",
       "name": "Take-Two Interactive Software, Inc.",
       "sector": "Technology"
@@ -3768,11 +3778,6 @@
       "sector": "Utilities"
     },
     {
-      "symbol": "VSXY",
-      "name": "Victoria's Secret & Company",
-      "sector": "Consumer Cyclical"
-    },
-    {
       "symbol": "VTR",
       "name": "Ventas, Inc.",
       "sector": "Real Estate"
@@ -3996,11 +4001,6 @@
       "symbol": "ZTS",
       "name": "Zoetis Inc.",
       "sector": "Healthcare"
-    },
-    {
-      "symbol": "ZWS",
-      "name": "Zurn Elkay Water Solutions Corporation",
-      "sector": "Industrials"
     }
   ]
 }
