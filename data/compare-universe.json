@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:00:25.958Z",
+  "generatedAt": "2026-12-04T06:41:23.319Z",
   "universeSize": 800,
   "entries": [
     {
@@ -243,11 +243,6 @@
       "sector": "Technology"
     },
     {
-      "symbol": "ANF",
-      "name": "Abercrombie & Fitch Co.",
-      "sector": "Consumer Cyclical"
-    },
-    {
       "symbol": "ANT",
       "name": "Anthropic PBC",
       "sector": "Technology"
@@ -468,6 +463,11 @@
       "sector": "Healthcare"
     },
     {
+      "symbol": "BIP",
+      "name": "Brookfield Infrastructure Partners L.P.",
+      "sector": "Utilities"
+    },
+    {
       "symbol": "BIPI",
       "name": "BIP Bermuda Holdings I Limited",
       "sector": "Industrials"
@@ -490,11 +490,6 @@
     {
       "symbol": "BLK",
       "name": "BlackRock, Inc.",
-      "sector": "Financial Services"
-    },
-    {
-      "symbol": "BMNR",
-      "name": "Bitmine Immersion Technologies, Inc.",
       "sector": "Financial Services"
     },
     {
@@ -668,6 +663,11 @@
       "sector": "Utilities"
     },
     {
+      "symbol": "CELH",
+      "name": "Celsius Holdings, Inc.",
+      "sector": "Consumer Defensive"
+    },
+    {
       "symbol": "CF",
       "name": "CF Industries Holdings, Inc.",
       "sector": "Basic Materials"
@@ -686,11 +686,6 @@
       "symbol": "CGNX",
       "name": "Cognex Corporation",
       "sector": "Technology"
-    },
-    {
-      "symbol": "CGON",
-      "name": "CG Oncology Inc.",
-      "sector": "Healthcare"
     },
     {
       "symbol": "CHD",
@@ -786,11 +781,6 @@
       "symbol": "CNC",
       "name": "Centene Corp.",
       "sector": "Healthcare"
-    },
-    {
-      "symbol": "CNM",
-      "name": "Core & Main, Inc.",
-      "sector": "Industrials"
     },
     {
       "symbol": "CNP",
@@ -1378,6 +1368,11 @@
       "sector": "Industrials"
     },
     {
+      "symbol": "FCFS",
+      "name": "FirstCash Holdings, Inc",
+      "sector": "Financial Services"
+    },
+    {
       "symbol": "FCNCA",
       "name": "First Citizens BancShares, Inc.",
       "sector": "Financial Services"
@@ -1521,11 +1516,6 @@
       "symbol": "FWONA",
       "name": "Formula One Group",
       "sector": "Communication Services"
-    },
-    {
-      "symbol": "GAP",
-      "name": "The Gap, Inc.",
-      "sector": "Consumer Cyclical"
     },
     {
       "symbol": "GD",
@@ -2333,6 +2323,11 @@
       "sector": "Consumer Defensive"
     },
     {
+      "symbol": "MOD",
+      "name": "Modexus Solutions, Inc.",
+      "sector": "Industrials"
+    },
+    {
       "symbol": "MOG-A",
       "name": "Moog Inc.",
       "sector": "Industrials"
@@ -2918,6 +2913,11 @@
       "sector": "Technology"
     },
     {
+      "symbol": "QLYS",
+      "name": "Qualys, Inc.",
+      "sector": "Technology"
+    },
+    {
       "symbol": "QNT",
       "name": "Quantinuum Inc. Class A Common Stock",
       "sector": "Technology"
@@ -3011,11 +3011,6 @@
       "symbol": "RHP",
       "name": "Ryman Hospitality Properties, Inc.",
       "sector": "Real Estate"
-    },
-    {
-      "symbol": "RIOT",
-      "name": "Riot Platforms, Inc.",
-      "sector": "Financial Services"
     },
     {
       "symbol": "RIVN",
@@ -3408,11 +3403,6 @@
       "sector": "Technology"
     },
     {
-      "symbol": "TECH",
-      "name": "Bio-Techne Corporation",
-      "sector": "Healthcare"
-    },
-    {
       "symbol": "TEM",
       "name": "Tempus AI, Inc.",
       "sector": "Healthcare"
@@ -3546,6 +3536,11 @@
       "symbol": "TTEK",
       "name": "Tetra Tech, Inc.",
       "sector": "Industrials"
+    },
+    {
+      "symbol": "TTMI",
+      "name": "TTM Technologies, Inc.",
+      "sector": "Technology"
     },
     {
       "symbol": "TTWO",
@@ -4001,6 +3996,11 @@
       "symbol": "ZTS",
       "name": "Zoetis Inc.",
       "sector": "Healthcare"
+    },
+    {
+      "symbol": "ZWS",
+      "name": "Zurn Elkay Water Solutions Corporation",
+      "sector": "Industrials"
     }
   ]
 }
