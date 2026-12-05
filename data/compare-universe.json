@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:41:23.319Z",
+  "generatedAt": "2026-12-05T15:00:15.030Z",
   "universeSize": 800,
   "entries": [
     {
@@ -243,6 +243,11 @@
       "sector": "Technology"
     },
     {
+      "symbol": "ANF",
+      "name": "Abercrombie & Fitch Co.",
+      "sector": "Consumer Cyclical"
+    },
+    {
       "symbol": "ANT",
       "name": "Anthropic PBC",
       "sector": "Technology"
@@ -280,6 +285,11 @@
     {
       "symbol": "APP",
       "name": "AppLovin Corporation",
+      "sector": "Technology"
+    },
+    {
+      "symbol": "APPF",
+      "name": "AppFolio Inc.",
       "sector": "Technology"
     },
     {
@@ -351,6 +361,11 @@
       "symbol": "AVY",
       "name": "Avery Dennison Corporation",
       "sector": "Consumer Cyclical"
+    },
+    {
+      "symbol": "AWI",
+      "name": "Armstrong World Industries, Inc.",
+      "sector": "Basic Materials"
     },
     {
       "symbol": "AWK",
@@ -1793,11 +1808,6 @@
       "sector": "Healthcare"
     },
     {
-      "symbol": "HUT",
-      "name": "Hut 8 Corp.",
-      "sector": "Financial Services"
-    },
-    {
       "symbol": "HWM",
       "name": "Howmet Aerospace Inc.",
       "sector": "Industrials"
@@ -2323,11 +2333,6 @@
       "sector": "Consumer Defensive"
     },
     {
-      "symbol": "MOD",
-      "name": "Modexus Solutions, Inc.",
-      "sector": "Industrials"
-    },
-    {
       "symbol": "MOG-A",
       "name": "Moog Inc.",
       "sector": "Industrials"
@@ -2681,6 +2686,11 @@
       "symbol": "PAA",
       "name": "Plains All American Pipeline, L.P.",
       "sector": "Energy"
+    },
+    {
+      "symbol": "PACS",
+      "name": "PACS Group, Inc.",
+      "sector": "Healthcare"
     },
     {
       "symbol": "PAG",
@@ -3538,11 +3548,6 @@
       "sector": "Industrials"
     },
     {
-      "symbol": "TTMI",
-      "name": "TTM Technologies, Inc.",
-      "sector": "Technology"
-    },
-    {
       "symbol": "TTWO",
       "name": "Take-Two Interactive Software, Inc.",
       "sector": "Technology"
@@ -3556,11 +3561,6 @@
       "symbol": "TWLO",
       "name": "Twilio Inc.",
       "sector": "Technology"
-    },
-    {
-      "symbol": "TWST",
-      "name": "Twist Bioscience Corporation",
-      "sector": "Healthcare"
     },
     {
       "symbol": "TXN",
