@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:00:15.030Z",
+  "generatedAt": "2026-12-10T21:45:34.563Z",
   "universeSize": 800,
   "entries": [
     {
@@ -85,11 +85,6 @@
     {
       "symbol": "AEP",
       "name": "American Electric Power Company, Inc.",
-      "sector": "Utilities"
-    },
-    {
-      "symbol": "AES",
-      "name": "The AES Corporation",
       "sector": "Utilities"
     },
     {
@@ -783,11 +778,6 @@
       "sector": "Utilities"
     },
     {
-      "symbol": "CMS-PB",
-      "name": "Consumers Energy Company",
-      "sector": "Utilities"
-    },
-    {
       "symbol": "CNA",
       "name": "CNA Financial Corporation",
       "sector": "Financial Services"
@@ -941,11 +931,6 @@
       "symbol": "CSX",
       "name": "CSX Corporation",
       "sector": "Industrials"
-    },
-    {
-      "symbol": "CTA-PA",
-      "name": "EIDP, Inc.",
-      "sector": "Basic Materials"
     },
     {
       "symbol": "CTAS",
@@ -1158,6 +1143,11 @@
       "sector": "Utilities"
     },
     {
+      "symbol": "DUOL",
+      "name": "Duolingo, Inc.",
+      "sector": "Technology"
+    },
+    {
       "symbol": "DVA",
       "name": "DaVita Inc.",
       "sector": "Healthcare"
@@ -1226,11 +1216,6 @@
       "symbol": "ELAN",
       "name": "Elanco Animal Health Incorporated",
       "sector": "Healthcare"
-    },
-    {
-      "symbol": "ELC",
-      "name": "Entergy Louisiana, LLC COLLATERAL TR MT",
-      "sector": "Utilities"
     },
     {
       "symbol": "ELS",
@@ -1838,11 +1823,6 @@
       "sector": "Healthcare"
     },
     {
-      "symbol": "IESC",
-      "name": "IES Holdings, Inc.",
-      "sector": "Industrials"
-    },
-    {
       "symbol": "IEX",
       "name": "IDEX Corporation",
       "sector": "Industrials"
@@ -1855,11 +1835,6 @@
     {
       "symbol": "ILMN",
       "name": "Illumina, Inc.",
-      "sector": "Healthcare"
-    },
-    {
-      "symbol": "IMVT",
-      "name": "Immunovant, Inc.",
       "sector": "Healthcare"
     },
     {
@@ -2143,11 +2118,6 @@
       "sector": "Industrials"
     },
     {
-      "symbol": "LNC",
-      "name": "Lincoln National Corporation",
-      "sector": "Financial Services"
-    },
-    {
       "symbol": "LNG",
       "name": "Cheniere Energy, Inc.",
       "sector": "Energy"
@@ -2333,6 +2303,11 @@
       "sector": "Consumer Defensive"
     },
     {
+      "symbol": "MOD",
+      "name": "Modexus Solutions, Inc.",
+      "sector": "Industrials"
+    },
+    {
       "symbol": "MOG-A",
       "name": "Moog Inc.",
       "sector": "Industrials"
@@ -2446,6 +2421,11 @@
       "symbol": "MUSA",
       "name": "Murphy USA Inc.",
       "sector": "Consumer Cyclical"
+    },
+    {
+      "symbol": "NAVN",
+      "name": "Navan, Inc.",
+      "sector": "Technology"
     },
     {
       "symbol": "NBIX",
@@ -2716,6 +2696,11 @@
       "symbol": "PB",
       "name": "Prosperity Bancshares, Inc.",
       "sector": "Financial Services"
+    },
+    {
+      "symbol": "PBF",
+      "name": "PBF Energy Inc.",
+      "sector": "Energy"
     },
     {
       "symbol": "PCAR",
@@ -3188,6 +3173,11 @@
       "sector": "Financial Services"
     },
     {
+      "symbol": "SFD",
+      "name": "Smithfield Foods, Inc.",
+      "sector": "Consumer Defensive"
+    },
+    {
       "symbol": "SGI",
       "name": "Somnigroup International Inc",
       "sector": "Consumer Cyclical"
@@ -3211,6 +3201,16 @@
       "symbol": "SJM",
       "name": "The J. M. Smucker Company",
       "sector": "Consumer Defensive"
+    },
+    {
+      "symbol": "SKYD",
+      "name": "Skydance Corporation",
+      "sector": "Communication Services"
+    },
+    {
+      "symbol": "SLAB",
+      "name": "Silicon Laboratories Inc.",
+      "sector": "Technology"
     },
     {
       "symbol": "SLB",
@@ -3458,6 +3458,11 @@
       "sector": "Communication Services"
     },
     {
+      "symbol": "TKR",
+      "name": "The Timken Company",
+      "sector": "Industrials"
+    },
+    {
       "symbol": "TLN",
       "name": "Talen Energy Corporation",
       "sector": "Utilities"
@@ -3686,11 +3691,6 @@
       "symbol": "VEEV",
       "name": "Veeva Systems Inc.",
       "sector": "Technology"
-    },
-    {
-      "symbol": "VFC",
-      "name": "V.F. Corporation",
-      "sector": "Consumer Cyclical"
     },
     {
       "symbol": "VG",
