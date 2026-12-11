@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:45:34.563Z",
+  "generatedAt": "2026-12-11T22:44:02.652Z",
   "universeSize": 800,
   "entries": [
     {
@@ -973,11 +973,6 @@
       "sector": "Industrials"
     },
     {
-      "symbol": "CYTK",
-      "name": "Cytokinetics, Incorporated",
-      "sector": "Healthcare"
-    },
-    {
       "symbol": "D",
       "name": "Dominion Energy, Inc.",
       "sector": "Utilities"
@@ -1498,6 +1493,11 @@
       "sector": "Energy"
     },
     {
+      "symbol": "FSS",
+      "name": "Federal Signal Corporation",
+      "sector": "Industrials"
+    },
+    {
       "symbol": "FTAI",
       "name": "FTAI Aviation Ltd.",
       "sector": "Industrials"
@@ -2011,6 +2011,11 @@
       "symbol": "KMI",
       "name": "Kinder Morgan, Inc.",
       "sector": "Energy"
+    },
+    {
+      "symbol": "KMX",
+      "name": "CarMax, Inc.",
+      "sector": "Consumer Cyclical"
     },
     {
       "symbol": "KNSL",
@@ -2698,11 +2703,6 @@
       "sector": "Financial Services"
     },
     {
-      "symbol": "PBF",
-      "name": "PBF Energy Inc.",
-      "sector": "Energy"
-    },
-    {
       "symbol": "PCAR",
       "name": "PACCAR Inc",
       "sector": "Industrials"
@@ -3173,11 +3173,6 @@
       "sector": "Financial Services"
     },
     {
-      "symbol": "SFD",
-      "name": "Smithfield Foods, Inc.",
-      "sector": "Consumer Defensive"
-    },
-    {
       "symbol": "SGI",
       "name": "Somnigroup International Inc",
       "sector": "Consumer Cyclical"
@@ -3566,6 +3561,11 @@
       "symbol": "TWLO",
       "name": "Twilio Inc.",
       "sector": "Technology"
+    },
+    {
+      "symbol": "TXG",
+      "name": "10x Genomics, Inc.",
+      "sector": "Healthcare"
     },
     {
       "symbol": "TXN",
