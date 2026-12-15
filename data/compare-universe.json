@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:44:02.652Z",
+  "generatedAt": "2026-12-15T00:07:56.035Z",
   "universeSize": 800,
   "entries": [
     {
@@ -280,11 +280,6 @@
     {
       "symbol": "APP",
       "name": "AppLovin Corporation",
-      "sector": "Technology"
-    },
-    {
-      "symbol": "APPF",
-      "name": "AppFolio Inc.",
       "sector": "Technology"
     },
     {
@@ -786,6 +781,11 @@
       "symbol": "CNC",
       "name": "Centene Corp.",
       "sector": "Healthcare"
+    },
+    {
+      "symbol": "CNM",
+      "name": "Core & Main, Inc.",
+      "sector": "Industrials"
     },
     {
       "symbol": "CNP",
@@ -1473,6 +1473,11 @@
       "sector": "Communication Services"
     },
     {
+      "symbol": "FR",
+      "name": "First Industrial Realty Trust, Inc.",
+      "sector": "Real Estate"
+    },
+    {
       "symbol": "FRHC",
       "name": "Freedom Holding Corp.",
       "sector": "Financial Services"
@@ -1491,11 +1496,6 @@
       "symbol": "FSLR",
       "name": "First Solar, Inc.",
       "sector": "Energy"
-    },
-    {
-      "symbol": "FSS",
-      "name": "Federal Signal Corporation",
-      "sector": "Industrials"
     },
     {
       "symbol": "FTAI",
@@ -1838,6 +1838,11 @@
       "sector": "Healthcare"
     },
     {
+      "symbol": "IMVT",
+      "name": "Immunovant, Inc.",
+      "sector": "Healthcare"
+    },
+    {
       "symbol": "INCY",
       "name": "Incyte Corporation",
       "sector": "Healthcare"
@@ -1963,11 +1968,6 @@
       "sector": "Financial Services"
     },
     {
-      "symbol": "JXN",
-      "name": "Jackson Financial Inc.",
-      "sector": "Financial Services"
-    },
-    {
       "symbol": "KDP",
       "name": "Keurig Dr Pepper Inc.",
       "sector": "Consumer Defensive"
@@ -2011,11 +2011,6 @@
       "symbol": "KMI",
       "name": "Kinder Morgan, Inc.",
       "sector": "Energy"
-    },
-    {
-      "symbol": "KMX",
-      "name": "CarMax, Inc.",
-      "sector": "Consumer Cyclical"
     },
     {
       "symbol": "KNSL",
@@ -2633,6 +2628,11 @@
       "sector": "Financial Services"
     },
     {
+      "symbol": "ORKA",
+      "name": "Oruka Therapeutics, Inc.",
+      "sector": "Healthcare"
+    },
+    {
       "symbol": "ORLY",
       "name": "O'Reilly Automotive, Inc.",
       "sector": "Consumer Cyclical"
@@ -3173,6 +3173,11 @@
       "sector": "Financial Services"
     },
     {
+      "symbol": "SFD",
+      "name": "Smithfield Foods, Inc.",
+      "sector": "Consumer Defensive"
+    },
+    {
       "symbol": "SGI",
       "name": "Somnigroup International Inc",
       "sector": "Consumer Cyclical"
@@ -3680,11 +3685,6 @@
     {
       "symbol": "V",
       "name": "Visa Inc.",
-      "sector": "Financial Services"
-    },
-    {
-      "symbol": "VCTR",
-      "name": "Victory Capital Holdings, Inc.",
       "sector": "Financial Services"
     },
     {
