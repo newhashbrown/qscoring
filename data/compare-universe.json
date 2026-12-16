@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:07:56.035Z",
+  "generatedAt": "2026-12-16T01:48:21.816Z",
   "universeSize": 800,
   "entries": [
     {
@@ -783,11 +783,6 @@
       "sector": "Healthcare"
     },
     {
-      "symbol": "CNM",
-      "name": "Core & Main, Inc.",
-      "sector": "Industrials"
-    },
-    {
       "symbol": "CNP",
       "name": "CenterPoint Energy, Inc.",
       "sector": "Utilities"
@@ -1415,11 +1410,6 @@
     {
       "symbol": "FICO",
       "name": "Fair Isaac Corporation",
-      "sector": "Technology"
-    },
-    {
-      "symbol": "FIG",
-      "name": "Figma, Inc.",
       "sector": "Technology"
     },
     {
@@ -2128,6 +2118,11 @@
       "sector": "Utilities"
     },
     {
+      "symbol": "LOAR",
+      "name": "Loar Holdings Inc.",
+      "sector": "Industrials"
+    },
+    {
       "symbol": "LOW",
       "name": "Lowe's Companies, Inc.",
       "sector": "Consumer Cyclical"
@@ -2261,6 +2256,11 @@
       "symbol": "MHK",
       "name": "Mohawk Industries, Inc.",
       "sector": "Consumer Cyclical"
+    },
+    {
+      "symbol": "MIRM",
+      "name": "Mirum Pharmaceuticals, Inc.",
+      "sector": "Healthcare"
     },
     {
       "symbol": "MKC",
@@ -3303,6 +3303,11 @@
       "sector": "Financial Services"
     },
     {
+      "symbol": "SPXC",
+      "name": "SPX Technologies, Inc.",
+      "sector": "Basic Materials"
+    },
+    {
       "symbol": "SRE",
       "name": "Sempra",
       "sector": "Utilities"
@@ -3456,11 +3461,6 @@
       "symbol": "TKO",
       "name": "TKO Group Holdings, Inc.",
       "sector": "Communication Services"
-    },
-    {
-      "symbol": "TKR",
-      "name": "The Timken Company",
-      "sector": "Industrials"
     },
     {
       "symbol": "TLN",
